@@ -76,7 +76,6 @@ function AppContent() {
       <div className="relative z-10">
         <main>
           <Home ref={sectionRefs.home} scrollToSection={scrollToSection}/>
-          <Terminal sections={sectionRefs} />
           <About ref={sectionRefs.about} />
           <Skills ref={sectionRefs.skills} />
           <Projects ref={sectionRefs.projects} />
@@ -102,10 +101,7 @@ function App() {
       <Routes>
         <Route path="/" element={<AppContent />} />
 
-        <Route 
-          path="/admin" 
-          element={isAuthenticated ? <AdminDashboard /> : <Navigate to="/" />} 
-        />
+        
 
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>

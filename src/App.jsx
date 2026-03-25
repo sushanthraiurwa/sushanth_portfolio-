@@ -3,13 +3,11 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import BottomNav from './components/BottomNav';
 import Home from './components/Home';
 import About from './components/About';
-import Terminal from './components/Terminal';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
 import LiquidEther from './components/LiquidEther';
-import AdminDashboard from './components/AdminDashboard';
 
 function AppContent() {
   const [activeSection, setActiveSection] = useState('home');

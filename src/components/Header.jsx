@@ -8,7 +8,7 @@ const Header = ({ navLinks, activeSection, scrollToSection, isMenuOpen, setIsMen
                 <div className="flex items-center justify-between h-20">
                     <div className="flex-shrink-0">
                         <a href="#home" onClick={(e) => { e.preventDefault(); scrollToSection('home'); }} className="text-3xl font-bold text-white transition-colors duration-300 hover:text-indigo-400">
-                           Tanmay G Shetty
+                           Sushanth Rai
                         </a>
                     </div>
                     <nav className="hidden md:block">
